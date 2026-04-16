@@ -70,13 +70,13 @@ export default function Home() {
         </div>
         <div className="w-full md:w-1/2 text-center md:text-left mt-6 md:mt-0">
           <div className="inline-block px-4 py-1 bg-perfectorGold/20 text-perfectorNavy font-bold uppercase tracking-widest text-xs rounded mb-4">Pillar 01</div>
-          <h2 className="text-4xl md:text-7xl font-black uppercase text-perfectorNavy mb-6 leading-none">Stage & <br className="hidden md:block"/><span className="text-perfectorGold italic font-serif normal-case">Screen</span></h2>
+          <h2 className="text-4xl md:text-7xl font-black uppercase text-perfectorNavy mb-6 leading-none">Stage &amp; <br className="hidden md:block"/><span className="text-perfectorGold italic font-serif normal-case">Screen</span></h2>
           <p className="text-lg md:text-xl text-gray-600 mb-8 font-medium leading-relaxed">
             Showcasing world-class productions, short films, and stage plays. We handle everything from casting and talent development to high-end digital ticketing.
           </p>
           <ul className="space-y-4 mb-10 text-base md:text-lg text-perfectorNavy font-semibold text-left mx-auto max-w-sm md:max-w-none md:mx-0">
             <li className="flex items-center gap-3"><span className="text-perfectorGold text-2xl">✓</span> Live Stage Play Ticketing</li>
-            <li className="flex items-center gap-3"><span className="text-perfectorGold text-2xl">✓</span> Actor & Talent Auditions</li>
+            <li className="flex items-center gap-3"><span className="text-perfectorGold text-2xl">✓</span> Actor &amp; Talent Auditions</li>
             <li className="flex items-center gap-3"><span className="text-perfectorGold text-2xl">✓</span> Short Film Premieres</li>
           </ul>
           <button className="w-full md:w-auto px-8 py-4 bg-perfectorNavy text-white font-bold uppercase tracking-widest hover:bg-perfectorGold transition-all rounded shadow-lg">
@@ -90,7 +90,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-5">
           <div className="text-center mb-12 md:mb-20">
             <div className="inline-block px-4 py-1 bg-perfectorNavy text-white font-bold uppercase tracking-widest text-xs rounded mb-4">Pillar 02</div>
-            <h2 className="text-4xl md:text-6xl font-black text-perfectorNavy uppercase">Cyber & Design</h2>
+            <h2 className="text-4xl md:text-6xl font-black text-perfectorNavy uppercase">Cyber &amp; Design</h2>
             <p className="text-lg md:text-xl text-gray-600 mt-4 md:mt-6 max-w-3xl mx-auto">Professional digital services tailored for students, creatives, and businesses. Order online and pay instantly via M-Pesa.</p>
           </div>
 
@@ -251,7 +251,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 10. SOCIAL MEDIA FEED (NEW) */}
+      {/* 10. SOCIAL MEDIA FEED */}
       <section className="py-16 md:py-24 bg-white border-b border-gray-200 overflow-hidden">
         <div className="max-w-7xl mx-auto px-5">
           <div className="text-center mb-12 md:mb-16">
@@ -290,7 +290,31 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 11. SEAMLESS CHECKOUT EXPERIENCE */}
+      {/* 11. TESTIMONIALS */}
+      <section className="py-16 md:py-24 bg-gray-50 border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-5 text-center">
+          <h2 className="text-4xl font-black text-perfectorNavy uppercase mb-12 md:mb-16">What The Community Says</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[1, 2, 3].map((t) => (
+              <div key={t} className="p-6 md:p-8 bg-white border border-gray-200 rounded-xl text-left relative shadow-sm">
+                <span className="text-6xl text-perfectorGold absolute top-4 left-4 opacity-20 font-serif">&quot;</span>
+                <p className="text-gray-700 font-medium leading-relaxed relative z-10 mb-8 italic">
+                  &quot;The Perfectors Hub completely transformed our event ticketing. The M-Pesa integration was flawless, and the dashboard tracking saved us hours of accounting.&quot;
+                </p>
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 bg-perfectorNavy rounded-full flex items-center justify-center text-white font-bold">C{t}</div>
+                  <div>
+                    <p className="font-black text-perfectorNavy uppercase text-sm md:text-base">Client Name</p>
+                    <p className="text-[10px] md:text-xs text-perfectorGold font-bold uppercase">Event Organizer</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 12. SEAMLESS CHECKOUT EXPERIENCE */}
       <section className="py-16 md:py-32 max-w-7xl mx-auto px-5 flex flex-col lg:flex-row items-center justify-between gap-10 md:gap-16">
         <div className="w-full lg:w-1/2 text-center lg:text-left">
           <div className="inline-block px-4 py-1 bg-perfectorNavy/10 text-perfectorNavy font-bold uppercase tracking-widest text-[10px] md:text-xs rounded mb-4 md:mb-6">Financial Technology</div>
@@ -305,7 +329,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 12. FOOTER */}
+      {/* 13. FOOTER */}
       <footer className="bg-perfectorNavy pt-16 md:pt-20 pb-8 md:pb-10">
         <div className="max-w-7xl mx-auto px-5 flex flex-col items-center text-center">
           <div className="mb-6 md:mb-8 bg-white px-5 py-2 md:px-6 md:py-3 rounded inline-block shadow-lg">
